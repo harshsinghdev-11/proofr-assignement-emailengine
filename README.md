@@ -1,25 +1,131 @@
 # founder-finder
 
-Find **published founder business email** from a company website URL.
+Find founder **business emails** for startups: scrape and search the public web, attribute **published** addresses to named founders, suggest and verify candidates when nothing is published.
 
-**Path:** `C:\Users\harsh\Desktop\founder-finder`
+**Path:** `C:\Users\harsh\Desktop\founder-finder`  
+**Version:** `0.5.0` (see `src/founder_finder/__init__.py`)
 
-**Next agent:** read [`AGENT_HANDOFF.md`](AGENT_HANDOFF.md) for pending work, locked rules, and Proofr integration.
+**Continuity:** [`AGENT_HANDOFF.md`](AGENT_HANDOFF.md) — Proofr integration, India seeds, locked rules.
 
-## Phases
+---
 
-| Phase | Status |
-|-------|--------|
-| **P1** | Published `founder_email` + evidence, fallbacks, manual steps |
-| **P2** | YC domain index (~all companies) + founder names from YC page |
-| **P3** | `email_pattern` + `inferred_candidates` (never in `founder_email`) + `mx` |
-| **P4** | `--verify` SMTP checks (max 2) + `accept_all` flag |
-| **P5** | Looped pipeline: name-first seeds, knowledge tiers, LLM email suggestions, bulk verify |
+## Two ways to run
 
-## Rules (locked)
+| Mode | Entry | You provide | Best for |
+|------|--------|-------------|----------|
+| **Legacy** | `founder-finder <url>` | URL only (names discovered) | Quick scrape, old `export_proofr_seed.py` batch |
+| **Looped (recommended)** | `--seeds-csv` or `--founder-name` | URL + **founder name** | Proofr `companies`, pattern + LLM + bulk SMTP verify |
 
-- `founder_email` = **published only** (`email_confidence`: `published` | `none`).
-- **Published wins** — pattern guesses live in `inferred_candidates` only.
+Looped logic lives in `lookup_founder_email()` ([`orchestrator.py`](src/founder_finder/orchestrator.py)). Legacy logic is `lookup_company()` ([`pipeline.py`](src/founder_finder/pipeline.py)).
+
+---
+
+## Looped pipeline (full flow)
+
+```mermaid
+flowchart TB
+  seed[FounderSeed url founder_name github_org loop_cap]
+  L0[Loop0 MX DNS]
+  L1[Loop1 site_light YC]
+  L2[Loop2 site_full web_search press]
+  L3[Loop3 blog pdf conference git]
+  pub[Published attribution rules plus optional LLM on pool]
+  cand[Candidates pattern git weak LLM suggest]
+  ver[Optional Reacher verify all candidates]
+  out[founder_loop_export.json]
+
+  seed --> L0 --> L1 --> L2 --> L3
+  L1 --> pub
+  L2 --> pub
+  L3 --> pub
+  pub -->|founder_email published| out
+  pub -->|none| cand --> ver --> out
+```
+
+### Resolution order (what counts as “the email”)
+
+1. **`founder_email`** + `email_confidence: published` — on-domain, non-generic, tied to founder name via rules or LLM **only from addresses already found on the web** ([`attribution.py`](src/founder_finder/attribution.py)).
+2. **`founder_email_verified`** + `email_source: smtp_probe` — Reacher says deliverable (not the same as published; use for `companies` when you accept SMTP).
+3. **Neither** — Mongo `companies` import falls back to `demo@gmail.com` unless you set email manually.
+
+Pattern guesses and LLM-suggested addresses are **never** promoted to `published` without web evidence.
+
+---
+
+## Knowledge loops (priority tiers)
+
+Each loop **adds** to a shared [`KnowledgeBundle`](src/founder_finder/knowledge.py) (`published` emails, text excerpts, git hints, `sources_used`). After loops 1–2, if a published attributed email exists and `stop_on_published` is on, deeper loops and LLM/verify can be skipped.
+
+| Loop | `max_loop` | Sources | Modules |
+|------|------------|---------|---------|
+| **0** | `0` | MX lookup only | [`mx.py`](src/founder_finder/mx.py) |
+| **1** | `≥1` | Homepage + contact/about (light crawl), YC index + page | [`scraper.fetch_site_light`](src/founder_finder/scraper.py), [`yc.py`](src/founder_finder/yc.py) |
+| **2** | `≥2` | Full site (~20 paths), DuckDuckGo + Wikipedia, India press | [`scraper.fetch_site`](src/founder_finder/scraper.py), [`search_web.py`](src/founder_finder/search_web.py), [`press.py`](src/founder_finder/press.py) |
+| **3** | `≥3` | Blog posts, PDFs, conference/speaker DDG hits, Git `git log` emails | [`sources/*`](src/founder_finder/sources/) |
+
+**Loop 3 notes**
+
+- **PDF:** `pip install -e ".[pdf]"` (PyMuPDF). Skipped if not installed.
+- **Git:** needs `git` on PATH; optional `github_org` in seeds, or org link from homepage HTML.
+- **Press / conference search:** DuckDuckGo HTML — often returns few results on some networks.
+
+YC company list caches to `%USERPROFILE%\.founder-finder\yc_companies_all.json` (~11MB first download).
+
+---
+
+## After knowledge: candidates and LLM
+
+### Deterministic candidates ([`candidates.py`](src/founder_finder/candidates.py))
+
+Merged list `candidate_emails[]` with `origin`:
+
+- `published` — already attributed  
+- `git_log` — `@domain` from commit history with author name match  
+- `pattern` — `first`, `first.last`, `firstlast`, `flast`, etc. from [`pattern.py`](src/founder_finder/pattern.py)  
+- `weak_local_match` — on-domain email whose local-part matches founder but weak snippet  
+- `llm_suggest` — from Ollama (below)
+
+Legacy field `inferred_candidates` mirrors non-published rows for older scripts.
+
+### Three LLM roles ([`extract_llm.py`](src/founder_finder/extract_llm.py), [`llm_candidates.py`](src/founder_finder/llm_candidates.py))
+
+| Role | When | May invent `@domain`? |
+|------|------|------------------------|
+| `extract_with_llm` | Legacy pipeline, no names found | No (names only) |
+| `attribute_emails_with_llm` | Published pool exists | **No** — pick from list only |
+| `suggest_emails_with_llm` | Looped pipeline after loop 2 (light) and/or loop 3 (rich) | **Yes** — hypotheses for verify only |
+
+**Ollama:** `OLLAMA_HOST` (default `http://localhost:11434`), `OLLAMA_MODEL` (default `qwen2.5:3b`). Disable with `--no-llm-suggest` or `--no-llm` (attribute only).
+
+---
+
+## SMTP verification
+
+| Flag | Behavior |
+|------|----------|
+| `--verify` | **Legacy** only: up to **2** `inferred_candidates` + catch-all probe |
+| `--verify-all-candidates` | **Looped:** up to **12** candidate probes + catch-all (default delay 0.5s between probes) |
+
+**Reacher (recommended on Windows):** no official Windows binary — install via WSL:
+
+```powershell
+.\scripts\install-reacher.ps1
+```
+
+Uses `bin\check_if_email_exists.cmd`. If Reacher is missing, set `FOUNDER_FINDER_SMTP_PROBE=1` for a weaker SMTP fallback.
+
+**Accept-all domains:** verification is untrusted; `best_verified_email` is not set.
+
+---
+
+## Locked rules
+
+- `founder_email` / `founders` Mongo import: **`published` only** with evidence.
+- `inferred_candidates`, `candidate_emails` (pattern / LLM): **not** published without a public source.
+- No LinkedIn automation, people-search APIs, or bought lists.
+- Business `@company` only for outreach; freemail flagged, not used as founder email.
+
+---
 
 ## Setup
 
@@ -28,72 +134,142 @@ cd $env:USERPROFILE\Desktop\founder-finder
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -e .
-ollama pull qwen2.5:3b   # optional
+
+# Optional
+ollama pull qwen2.5:3b
+pip install -e ".[pdf]"
+.\scripts\install-reacher.ps1
 ```
 
-YC index caches to `%USERPROFILE%\.founder-finder\yc_companies_all.json` on first run (~11MB download).
+Environment: `.env` may hold `MONGO_URI` for Proofr (do not commit). Founder-finder does not require Mongo to run exports.
 
-**Proofr / India-only seeds:** use `data/proofr_seed_urls.txt` (Indian startups). Export for MongoDB:
-
-```powershell
-.\.venv\Scripts\python scripts\export_proofr_seed.py --no-search --no-yc
-uv run python ..\proofr\proofr-backend\scripts\import_founders_from_json.py data\proofr_export_published.json
-```
+---
 
 ## Usage
 
-```powershell
-founder-finder https://stripe.com --json
-founder-finder --file urls.csv --json --csv-out results.csv
-founder-finder https://example.com --no-search
-founder-finder https://example.com --no-yc
-founder-finder https://stripe.com --no-search --verify --json
+### Looped pipeline (name-first)
 
-# Name-first looped pipeline (published → LLM candidates → optional Reacher on all candidates)
-founder-finder --seeds-csv data\founder_seeds.example.csv --max-loop 3 --json -o data\founder_loop_export.json
-founder-finder https://mem0.ai --founder-name "Taranjeet Singh" --max-loop 2 --no-llm-suggest --json
-.\.venv\Scripts\python scripts\run_founder_email_loops.py -f data\founder_seeds.csv --max-loop 3
+**1. Seeds file** — copy [`data/founder_seeds.example.csv`](data/founder_seeds.example.csv) to `data/founder_seeds.csv`:
 
-# PDF extraction in loop 3 (optional)
-pip install -e ".[pdf]"
+```csv
+url,founder_name,github_org,company_name,loop_cap
+https://cardboard.ai,Saksham Aggarwal,cardboard-ai,Cardboard,3
 ```
 
-**Companies Mongo import** (published, then `smtp_probe`, else demo):
+**2. Run batch:**
 
 ```powershell
-uv run python ..\proofr\proofr-backend\scripts\import_companies_from_json.py data\founder_loop_export.json
+.\.venv\Scripts\python scripts\run_founder_email_loops.py `
+  -f data\founder_seeds.csv `
+  --max-loop 3 `
+  -o data\founder_loop_export.json
+
+# With Reacher on all candidates (slow)
+.\.venv\Scripts\python scripts\run_founder_email_loops.py `
+  -f data\founder_seeds.csv --max-loop 3 --verify-all-candidates -o data\founder_loop_export.json
+```
+
+**CLI equivalents:**
+
+```powershell
+founder-finder --seeds-csv data\founder_seeds.csv --max-loop 3 --json -o data\founder_loop_export.json
+founder-finder https://mem0.ai --founder-name "Taranjeet Singh" --max-loop 2 --verify-all-candidates --json
 ```
 
 | Flag | Meaning |
 |------|---------|
-| `--no-search` | No web/press search |
-| `--no-yc` | Skip Y Combinator index |
-| `--no-llm` | Skip Ollama |
-| `--verify` | Probe up to **2** inferred emails (not published `founder_email`) |
+| `--seeds-csv` | CSV/JSON with `url`, `founder_name`, optional `github_org`, `loop_cap` |
+| `--founder-name` | Repeatable; use with a single URL |
+| `--max-loop` | `0`–`3` — highest knowledge tier to run |
+| `--verify-all-candidates` | Looped Reacher on candidate list |
+| `--no-llm-suggest` | Skip Ollama email suggestions |
+| `--llm-rich-only` | Skip light LLM pass; rich pass after loop 3 only |
+| `--no-search` | Skip web + press (loop 2) |
+| `--no-yc` | Skip YC |
+| `--no-llm` | Skip LLM attribution on published pool |
+| `-o` / `--output` | Write JSON to file |
 
-### Reacher (Option A — recommended for `--verify`)
-
-Official **Windows** binaries are not published; use the installer (downloads Linux CLI into **WSL** and adds `bin/check_if_email_exists.cmd`):
+### Legacy URL-only
 
 ```powershell
-cd $env:USERPROFILE\Desktop\founder-finder
-.\scripts\install-reacher.ps1   # needs WSL + curl; puts binary in tools\reacher\
-founder-finder https://stripe.com --no-search --verify --json
+founder-finder https://example.com --json
+founder-finder --file data\proofr_seed_urls.txt --json
+founder-finder https://example.com --no-search --verify --json
 ```
 
-Auto-detects `bin\check_if_email_exists.cmd` (calls Reacher inside WSL). Each `--verify` run may take **1–2 minutes** (SMTP checks). Max **2 probes** per company.
+Batch export (legacy, no founder names in input):
 
-Fallback (less reliable): `$env:FOUNDER_FINDER_SMTP_PROBE = "1"`
+```powershell
+.\.venv\Scripts\python scripts\export_proofr_seed.py -f data\proofr_seed_urls.txt -o data\proofr_export.json
+```
+
+---
+
+## Proofr / MongoDB
+
+| Collection | Import script | Email rule |
+|------------|---------------|------------|
+| **`founders`** | `proofr-backend/scripts/import_founders_from_json.py` | **Published only** |
+| **`companies`** | `proofr-backend/scripts/import_companies_from_json.py` | Published → `smtp_probe` (`founder_email_verified`) → `demo@gmail.com` |
+
+```powershell
+cd C:\Users\harsh\Desktop\proofr\proofr-backend
+uv run python scripts\import_companies_from_json.py C:\Users\harsh\Desktop\founder-finder\data\founder_loop_export.json
+```
+
+Company docs include `founderEmailSource`: `published` | `smtp_probe` | `demo`.
+
+India URL list (legacy batch, no names): [`data/proofr_seed_urls.txt`](data/proofr_seed_urls.txt).
+
+---
 
 ## Key JSON fields
 
-- `founder_email`, `email_evidence`, `founders[]`
-- `yc` — `{ matched, url, batch, name, slug }`
-- `email_pattern` — `{ pattern, confidence, sample_emails }`
-- `inferred_candidates` — ranked guesses when no published founder email
-- `mx` — `{ ok, hosts }`
-- `smtp_verification` — `{ accept_all, checks, tool, warning }` when `--verify`
+### Looped export (`FounderEmailLoopResult`)
+
+| Field | Meaning |
+|-------|---------|
+| `founder_name_input` | Your seed name |
+| `founder_email`, `email_confidence`, `email_evidence` | **Published** only |
+| `founder_email_verified`, `email_source` | SMTP best guess (`smtp_probe`) |
+| `knowledge_loops_run`, `sources_used` | Which tiers ran |
+| `candidate_emails` | Ranked list with `origin`, `rank`, `note` |
+| `llm_suggestions` | Raw Ollama suggest output |
+| `email_pattern`, `mx`, `smtp_verification` | Pattern + DNS + verify report |
+| `yc`, `fallback_contacts`, `personal_risk_emails` | Same as legacy |
+| `compliance` | Tags e.g. `llm_suggestions_are_not_published`, `smtp_probe_not_published` |
+
+### Legacy export (`CompanyEmailResult`)
+
+`founder_name`, `founders[]`, `inferred_candidates`, `manual_next_steps` — see [`pipeline.py`](src/founder_finder/pipeline.py).
+
+---
+
+## Project layout
+
+```
+founder-finder/
+  README.md
+  AGENT_HANDOFF.md
+  data/
+    founder_seeds.example.csv
+    proofr_seed_urls.txt
+  scripts/
+    run_founder_email_loops.py   # looped batch
+    export_proofr_seed.py        # legacy batch
+    install-reacher.ps1
+  src/founder_finder/
+    orchestrator.py              # looped entry
+    pipeline.py                  # legacy entry
+    knowledge.py seeds.py candidates.py llm_candidates.py
+    scraper.py emails.py attribution.py pattern.py verify.py
+    search_web.py press.py yc.py yc_index.py mx.py extract_llm.py
+    sources/                     # loop 3: blogs, pdfs, conferences, github_git
+    cli.py
+```
+
+---
 
 ## Compliance
 
-Business addresses only; verify before outreach; DPDP-aware. Do not mail `inferred_candidates` without a second source.
+Business addresses only; verify before outreach; DPDP-aware. Do not treat `smtp_probe` or LLM suggestions as proof of public publication. Do not mail `inferred_candidates` without a second source.
