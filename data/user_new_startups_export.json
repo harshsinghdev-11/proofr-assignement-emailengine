@@ -800,87 +800,7 @@
     "url": "https://www.zeptonow.com/",
     "company_name": "Zepto",
     "domain": "zeptonow.com",
-    "founder_name": null,
-    "founder_email": null,
-    "email_confidence": "none",
-    "email_evidence": [],
-    "founders": [],
-    "fallback_contacts": [],
-    "yc": {
-      "matched": false,
-      "url": null,
-      "batch": null,
-      "name": null,
-      "slug": null,
-      "source": null
-    },
-    "personal_risk_emails": [],
-    "manual_next_steps": [],
-    "compliance": [
-      "business_address_only",
-      "published_email_only_in_founder_email",
-      "verify_before_outreach_dpdp",
-      "inferred_candidates_are_not_published_verify_manually"
-    ],
-    "sources_scraped": [],
-    "email_pattern": {
-      "pattern": null,
-      "confidence": "none",
-      "sample_emails": []
-    },
-    "inferred_candidates": [],
-    "mx": {
-      "ok": null,
-      "hosts": []
-    },
-    "smtp_verification": {},
-    "errors": []
-  },
-  {
-    "url": "https://neysa.ai/",
-    "company_name": "Neysa",
-    "domain": "neysa.ai",
-    "founder_name": null,
-    "founder_email": null,
-    "email_confidence": "none",
-    "email_evidence": [],
-    "founders": [],
-    "fallback_contacts": [],
-    "yc": {
-      "matched": false,
-      "url": null,
-      "batch": null,
-      "name": null,
-      "slug": null,
-      "source": null
-    },
-    "personal_risk_emails": [],
-    "manual_next_steps": [],
-    "compliance": [
-      "business_address_only",
-      "published_email_only_in_founder_email",
-      "verify_before_outreach_dpdp",
-      "inferred_candidates_are_not_published_verify_manually"
-    ],
-    "sources_scraped": [],
-    "email_pattern": {
-      "pattern": null,
-      "confidence": "none",
-      "sample_emails": []
-    },
-    "inferred_candidates": [],
-    "mx": {
-      "ok": null,
-      "hosts": []
-    },
-    "smtp_verification": {},
-    "errors": []
-  },
-  {
-    "url": "https://www.pixxel.space/",
-    "company_name": "Pixxel",
-    "domain": "pixxel.space",
-    "founder_name": null,
+    "founder_name": "Shubham Gupta",
     "founder_email": null,
     "email_confidence": "none",
     "email_evidence": [],
@@ -920,7 +840,7 @@
     "url": "https://www.skyroot.in/",
     "company_name": "Skyroot Aerospace",
     "domain": "skyroot.in",
-    "founder_name": null,
+    "founder_name": "Pawan Kumar Chandana",
     "founder_email": null,
     "email_confidence": "none",
     "email_evidence": [],
@@ -1200,46 +1120,6 @@
     "url": "https://razorpay.com/",
     "company_name": "Razorpay",
     "domain": "razorpay.com",
-    "founder_name": null,
-    "founder_email": null,
-    "email_confidence": "none",
-    "email_evidence": [],
-    "founders": [],
-    "fallback_contacts": [],
-    "yc": {
-      "matched": false,
-      "url": null,
-      "batch": null,
-      "name": null,
-      "slug": null,
-      "source": null
-    },
-    "personal_risk_emails": [],
-    "manual_next_steps": [],
-    "compliance": [
-      "business_address_only",
-      "published_email_only_in_founder_email",
-      "verify_before_outreach_dpdp",
-      "inferred_candidates_are_not_published_verify_manually"
-    ],
-    "sources_scraped": [],
-    "email_pattern": {
-      "pattern": null,
-      "confidence": "none",
-      "sample_emails": []
-    },
-    "inferred_candidates": [],
-    "mx": {
-      "ok": null,
-      "hosts": []
-    },
-    "smtp_verification": {},
-    "errors": []
-  },
-  {
-    "url": "https://krutrim.ai/",
-    "company_name": "Krutrim",
-    "domain": "krutrim.ai",
     "founder_name": null,
     "founder_email": null,
     "email_confidence": "none",
