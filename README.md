@@ -9,6 +9,42 @@ Find founder **business emails** for startups: scrape and search the public web,
 
 ---
 
+## Milestone: first looped published founder email (Mem0)
+
+| Field | Value |
+|-------|--------|
+| **Company** | [Mem0](https://mem0.ai) (`mem0.ai`) |
+| **Founder** | Taranjeet Singh (seed name from [`data/founder_seeds.example.csv`](data/founder_seeds.example.csv)) |
+| **Email** | `taranjeet@mem0.ai` |
+| **Export** | [`data/founder_loop_export.json`](data/founder_loop_export.json) (loop 3 batch) |
+
+**What it passed (pipeline rules)**
+
+- **Looped knowledge (0–3):** MX, light + full site scrape, YC index + page, web search, press, git attempt.
+- **Published gate:** `email_confidence: published`, on-domain `@mem0.ai`, non-generic, attributed to the seeded founder.
+- **Public evidence:** address appears on [YC company page](https://www.ycombinator.com/companies/mem0) (primary evidence for Mongo `email.evidence`).
+
+**Supplementary checks (Dec 2025)**
+
+| Check | Result |
+|-------|--------|
+| Reacher **syntax** | Valid |
+| Reacher **MX** | Google Workspace, `accepts_mail: true` |
+| Reacher **SMTP RCPT** | Inconclusive (`is_reachable: unknown` — WSL/network blocked port 25 on dev machine) |
+
+SMTP verification does **not** upgrade an address to `published`; it is optional follow-up before outreach.
+
+**Proofr import (founders collection):**
+
+```powershell
+cd C:\Users\harsh\Desktop\proofr\proofr-backend
+uv run python scripts\import_founders_from_json.py C:\Users\harsh\Desktop\founder-finder\data\founder_loop_export.json
+```
+
+Upserts `founderId` `mem0-ai-taranjeet-singh` with `email.label: published`.
+
+---
+
 ## Two ways to run
 
 | Mode | Entry | You provide | Best for |
