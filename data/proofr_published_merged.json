@@ -1,0 +1,29 @@
+[
+  {
+    "url": "https://resend.com",
+    "company_name": "Resend",
+    "domain": "resend.com",
+    "founder_name": "Zeno Rocha",
+    "founder_email": "zeno@resend.com",
+    "email_confidence": "published",
+    "email_evidence": ["https://resend.com/about"],
+    "founders": [
+      {"name": "Zeno Rocha", "email": "zeno@resend.com", "email_confidence": "published", "email_evidence": ["https://resend.com/about"]},
+      {"name": "Bu Kinoshita", "email": "bu@resend.com", "email_confidence": "published", "email_evidence": ["https://resend.com/about"]}
+    ],
+    "yc": {"matched": false}
+  },
+  {
+    "url": "https://bucket.co",
+    "company_name": "Bucket",
+    "domain": "bucket.co",
+    "founder_name": "Rasmus Makwarth",
+    "founder_email": "rasmus@bucket.co",
+    "email_confidence": "published",
+    "email_evidence": ["https://reflag.com/company"],
+    "founders": [
+      {"name": "Rasmus Makwarth", "email": "rasmus@bucket.co", "email_confidence": "published", "email_evidence": ["https://reflag.com/company"]}
+    ],
+    "yc": {"matched": false}
+  }
+]

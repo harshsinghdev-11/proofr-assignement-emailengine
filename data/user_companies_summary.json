@@ -1,0 +1,46 @@
+[
+  {
+    "company": "Zerodha",
+    "domain": "zerodha.com",
+    "country": "IN",
+    "founders_public": ["Nithin Kamath", "Nikhil Kamath"],
+    "founder_email_published": null
+  },
+  {
+    "company": "Postman",
+    "domain": "postman.com",
+    "country": "IN-founded",
+    "founders_public": ["Abhinav Asthana", "Ankit Sobti", "Abhijit Kane"],
+    "founder_email_published": null,
+    "fallback": ["info@postman.com"]
+  },
+  {
+    "company": "Exotel",
+    "domain": "exotel.com",
+    "country": "IN",
+    "founders_public": ["Shivakumar (Shivku)", "Ishwar Sridhar", "Siddharth Ramesh"],
+    "founder_email_published": null
+  },
+  {
+    "company": "High Finance Residency / Proofr",
+    "domain": "highfinanceresidency.com",
+    "country": "IN",
+    "founder_email_published": null,
+    "note": "Confirm correct Proofr company URL if different"
+  },
+  {
+    "company": "Skyroot Aerospace",
+    "domain": "skyroot.in",
+    "country": "IN",
+    "founders_public": ["Pawan Kumar Chandana", "Naga Bharath Daka"],
+    "founder_email_published": null
+  },
+  {
+    "company": "Netradyne",
+    "domain": "netradyne.com",
+    "country": "IN-US",
+    "founders_public": ["Avneesh Agrawal", "David Julian"],
+    "founder_email_published": null,
+    "fallback": ["press@netradyne.com"]
+  }
+]

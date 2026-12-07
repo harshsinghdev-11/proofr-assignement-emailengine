@@ -1,0 +1,363 @@
+﻿[
+  {
+    "url": "https://zerodha.com",
+    "company_name": "Zerodha: Online brokerage platform for stock trading & investing",
+    "domain": "zerodha.com",
+    "founder_name": null,
+    "founder_email": null,
+    "email_confidence": "none",
+    "email_evidence": [],
+    "founders": [],
+    "fallback_contacts": [],
+    "yc": {
+      "matched": false
+    },
+    "personal_risk_emails": [],
+    "manual_next_steps": [
+      "Google dork: site:zerodha.com \"@zerodha.com\"",
+      "Google dork: site:linkedin.com/in \"Zerodha: Online brokerage platform for stock trading & investing\" founder",
+      "MCA / Zauba / Tofler: search legal name for Zerodha: Online brokerage platform for stock trading & investing",
+      "LinkedIn: open founder profile \u2192 Contact info (manual)",
+      "Wayback Machine: old /contact page on zerodha.com"
+    ],
+    "compliance": [
+      "business_address_only",
+      "published_email_only_in_founder_email",
+      "verify_before_outreach_dpdp"
+    ],
+    "sources_scraped": [
+      "https://zerodha.com",
+      "https://zerodha.com/about"
+    ],
+    "email_pattern": {
+      "pattern": null,
+      "confidence": "low",
+      "sample_emails": []
+    },
+    "inferred_candidates": [],
+    "mx": {
+      "ok": true,
+      "hosts": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "aspmx.l.google.com",
+        "aspmx2.googlemail.com",
+        "aspmx3.googlemail.com"
+      ]
+    },
+    "smtp_verification": {},
+    "errors": []
+  },
+  {
+    "url": "https://postman.com",
+    "company_name": "API engineering for your agents",
+    "domain": "postman.com",
+    "founder_name": "Abhinav Asthana",
+    "founder_email": null,
+    "email_confidence": "none",
+    "email_evidence": [],
+    "founders": [
+      {
+        "name": "Abhinav Asthana",
+        "email": null,
+        "email_confidence": "none",
+        "email_evidence": []
+      },
+      {
+        "name": "Ankit Sobti",
+        "email": null,
+        "email_confidence": "none",
+        "email_evidence": []
+      },
+      {
+        "name": "Abhijit Kane",
+        "email": null,
+        "email_confidence": "none",
+        "email_evidence": []
+      }
+    ],
+    "fallback_contacts": [
+      {
+        "email": "info@postman.com",
+        "type": "generic",
+        "source_url": "https://www.postman.com/company/about-postman/"
+      }
+    ],
+    "yc": {
+      "matched": false
+    },
+    "personal_risk_emails": [],
+    "manual_next_steps": [
+      "Google dork: site:postman.com \"@postman.com\"",
+      "Google dork: \"Abhinav Asthana\" \"@postman.com\"",
+      "Google dork: site:linkedin.com/in \"API engineering for your agents\" founder",
+      "MCA / Zauba / Tofler: search legal name for API engineering for your agents",
+      "LinkedIn: open founder profile \u2192 Contact info (manual)",
+      "Wayback Machine: old /contact page on postman.com"
+    ],
+    "compliance": [
+      "business_address_only",
+      "published_email_only_in_founder_email",
+      "verify_before_outreach_dpdp",
+      "inferred_candidates_are_not_published_verify_manually"
+    ],
+    "sources_scraped": [
+      "https://www.postman.com/",
+      "https://www.postman.com/company/about-postman/",
+      "https://www.postman.com/pricing/",
+      "https://www.postman.com/company/contact-us/",
+      "https://www.postman.com/company/press-media/",
+      "https://www.postman.com/company/careers/"
+    ],
+    "email_pattern": {
+      "pattern": "first.last",
+      "confidence": "low",
+      "sample_emails": [
+        "info@postman.com"
+      ]
+    },
+    "inferred_candidates": [
+      {
+        "email": "abhinav.asthana@postman.com",
+        "rank": 1,
+        "verified": false,
+        "note": "inferred from pattern \u2014 not published"
+      },
+      {
+        "email": "abhinav@postman.com",
+        "rank": 2,
+        "verified": false,
+        "note": "inferred from pattern \u2014 not published"
+      }
+    ],
+    "mx": {
+      "ok": true,
+      "hosts": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "aspmx.l.google.com"
+      ]
+    },
+    "smtp_verification": {},
+    "errors": []
+  },
+  {
+    "url": "https://exotel.com",
+    "company_name": "Transform Customer Experience and Engagement with AI",
+    "domain": "exotel.com",
+    "founder_name": null,
+    "founder_email": null,
+    "email_confidence": "none",
+    "email_evidence": [],
+    "founders": [],
+    "fallback_contacts": [],
+    "yc": {
+      "matched": false
+    },
+    "personal_risk_emails": [],
+    "manual_next_steps": [
+      "Google dork: site:exotel.com \"@exotel.com\"",
+      "Google dork: site:linkedin.com/in \"Transform Customer Experience and Engagement with AI\" founder",
+      "MCA / Zauba / Tofler: search legal name for Transform Customer Experience and Engagement with AI",
+      "LinkedIn: open founder profile \u2192 Contact info (manual)",
+      "Wayback Machine: old /contact page on exotel.com"
+    ],
+    "compliance": [
+      "business_address_only",
+      "published_email_only_in_founder_email",
+      "verify_before_outreach_dpdp"
+    ],
+    "sources_scraped": [
+      "https://exotel.com",
+      "https://exotel.com/about-us/",
+      "https://exotel.com/contact/",
+      "https://exotel.com/about-us/careers/",
+      "https://exotel.com/privacy-policy/"
+    ],
+    "email_pattern": {
+      "pattern": null,
+      "confidence": "low",
+      "sample_emails": []
+    },
+    "inferred_candidates": [],
+    "mx": {
+      "ok": true,
+      "hosts": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "aspmx.l.google.com"
+      ]
+    },
+    "smtp_verification": {},
+    "errors": []
+  },
+  {
+    "url": "https://highfinanceresidency.com",
+    "company_name": "The High Finance Residency by Proofr",
+    "domain": "highfinanceresidency.com",
+    "founder_name": null,
+    "founder_email": null,
+    "email_confidence": "none",
+    "email_evidence": [],
+    "founders": [],
+    "fallback_contacts": [],
+    "yc": {
+      "matched": false
+    },
+    "personal_risk_emails": [],
+    "manual_next_steps": [
+      "Google dork: site:highfinanceresidency.com \"@highfinanceresidency.com\"",
+      "Google dork: site:linkedin.com/in \"The High Finance Residency by Proofr\" founder",
+      "MCA / Zauba / Tofler: search legal name for The High Finance Residency by Proofr",
+      "LinkedIn: open founder profile \u2192 Contact info (manual)",
+      "Wayback Machine: old /contact page on highfinanceresidency.com"
+    ],
+    "compliance": [
+      "business_address_only",
+      "published_email_only_in_founder_email",
+      "verify_before_outreach_dpdp"
+    ],
+    "sources_scraped": [
+      "https://highfinanceresidency.com",
+      "https://highfinanceresidency.com/privacy/"
+    ],
+    "email_pattern": {
+      "pattern": "firstlast",
+      "confidence": "low",
+      "sample_emails": [
+        "admissions@highfinanceresidency.com"
+      ]
+    },
+    "inferred_candidates": [],
+    "mx": {
+      "ok": false,
+      "hosts": []
+    },
+    "smtp_verification": {},
+    "errors": []
+  },
+  {
+    "url": "https://skyroot.in",
+    "company_name": "Skyroot",
+    "domain": "skyroot.in",
+    "founder_name": null,
+    "founder_email": null,
+    "email_confidence": "none",
+    "email_evidence": [],
+    "founders": [],
+    "fallback_contacts": [],
+    "yc": {
+      "matched": false
+    },
+    "personal_risk_emails": [],
+    "manual_next_steps": [
+      "Google dork: site:skyroot.in \"@skyroot.in\"",
+      "Google dork: site:linkedin.com/in \"Skyroot\" founder",
+      "MCA / Zauba / Tofler: search legal name for Skyroot",
+      "LinkedIn: open founder profile \u2192 Contact info (manual)",
+      "Wayback Machine: old /contact page on skyroot.in"
+    ],
+    "compliance": [
+      "business_address_only",
+      "published_email_only_in_founder_email",
+      "verify_before_outreach_dpdp"
+    ],
+    "sources_scraped": [
+      "https://www.skyroot.in/",
+      "https://www.skyroot.in/about-skyroot",
+      "https://www.skyroot.in/contact",
+      "https://www.skyroot.in/careers"
+    ],
+    "email_pattern": {
+      "pattern": null,
+      "confidence": "low",
+      "sample_emails": []
+    },
+    "inferred_candidates": [],
+    "mx": {
+      "ok": true,
+      "hosts": [
+        "skyroot-in-1.fortimailcloud.com",
+        "skyroot-in-2.fortimailcloud.com",
+        "skyroot-in.mail.protection.outlook.com"
+      ]
+    },
+    "smtp_verification": {},
+    "errors": []
+  },
+  {
+    "url": "https://netradyne.com",
+    "company_name": "AI Driver Safety & Fleet Management Platform",
+    "domain": "netradyne.com",
+    "founder_name": null,
+    "founder_email": null,
+    "email_confidence": "none",
+    "email_evidence": [],
+    "founders": [],
+    "fallback_contacts": [
+      {
+        "email": "press@netradyne.com",
+        "type": "generic",
+        "source_url": "https://www.netradyne.com/company/contact"
+      },
+      {
+        "email": "support@netradyne.com",
+        "type": "generic",
+        "source_url": "https://www.netradyne.com/company/contact"
+      },
+      {
+        "email": "privacy@netradyne.com",
+        "type": "generic",
+        "source_url": "https://www.netradyne.com/legal/privacy-policy"
+      }
+    ],
+    "yc": {
+      "matched": false
+    },
+    "personal_risk_emails": [],
+    "manual_next_steps": [
+      "Google dork: site:netradyne.com \"@netradyne.com\"",
+      "Google dork: site:linkedin.com/in \"AI Driver Safety & Fleet Management Platform\" founder",
+      "MCA / Zauba / Tofler: search legal name for AI Driver Safety & Fleet Management Platform",
+      "LinkedIn: open founder profile \u2192 Contact info (manual)",
+      "Wayback Machine: old /contact page on netradyne.com"
+    ],
+    "compliance": [
+      "business_address_only",
+      "published_email_only_in_founder_email",
+      "verify_before_outreach_dpdp"
+    ],
+    "sources_scraped": [
+      "https://www.netradyne.com/",
+      "https://www.netradyne.com/company/about",
+      "https://www.netradyne.com/company/contact",
+      "https://www.netradyne.com/company/careers",
+      "https://www.netradyne.com/legal/privacy",
+      "https://www.netradyne.com/legal/privacy-policy"
+    ],
+    "email_pattern": {
+      "pattern": "firstlast",
+      "confidence": "medium",
+      "sample_emails": [
+        "partnersupport@netradyne.com",
+        "amazon.support@netradyne.com",
+        "hr@netradyne.com",
+        "dpo@netradyne.com"
+      ]
+    },
+    "inferred_candidates": [],
+    "mx": {
+      "ok": true,
+      "hosts": [
+        "mxa-009e7801.gslb.pphosted.com",
+        "mxb-009e7801.gslb.pphosted.com"
+      ]
+    },
+    "smtp_verification": {},
+    "errors": []
+  }
+]

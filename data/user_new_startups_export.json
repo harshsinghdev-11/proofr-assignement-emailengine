@@ -1,0 +1,799 @@
+[
+  {
+    "url": "https://www.cardboard.ai/",
+    "company_name": "Cardboard",
+    "domain": "cardboard.ai",
+    "founder_name": "Saksham Aggarwal",
+    "founder_email": null,
+    "email_confidence": "none",
+    "email_evidence": [],
+    "founders": [
+      {
+        "name": "Saksham Aggarwal",
+        "email": null,
+        "email_confidence": "none",
+        "email_evidence": []
+      },
+      {
+        "name": "Ishan Sharma",
+        "email": null,
+        "email_confidence": "none",
+        "email_evidence": []
+      }
+    ],
+    "fallback_contacts": [],
+    "yc": {
+      "matched": true,
+      "url": "https://www.ycombinator.com/companies/cardboard",
+      "batch": "Winter 2026",
+      "name": "Cardboard",
+      "slug": "cardboard",
+      "source": "index+scrape"
+    },
+    "personal_risk_emails": [],
+    "manual_next_steps": [
+      "Google dork: site:www.cardboard.ai \"@www.cardboard.ai\"",
+      "Google dork: \"Saksham Aggarwal\" \"@www.cardboard.ai\"",
+      "Google dork: site:linkedin.com/in \"Cardboard\" founder",
+      "MCA / Zauba / Tofler: search legal name for Cardboard",
+      "LinkedIn: open founder profile \u2192 Contact info (manual)",
+      "Wayback Machine: old /contact page on www.cardboard.ai"
+    ],
+    "compliance": [
+      "business_address_only",
+      "published_email_only_in_founder_email",
+      "verify_before_outreach_dpdp",
+      "inferred_candidates_are_not_published_verify_manually"
+    ],
+    "sources_scraped": [
+      "https://www.cardboard.ai",
+      "https://www.cardboard.ai/careers",
+      "https://www.cardboard.ai/privacy"
+    ],
+    "email_pattern": {
+      "pattern": "first.last",
+      "confidence": "low",
+      "sample_emails": []
+    },
+    "inferred_candidates": [
+      {
+        "email": "saksham.aggarwal@cardboard.ai",
+        "rank": 1,
+        "verified": false,
+        "note": "inferred from pattern \u2014 not published"
+      },
+      {
+        "email": "saksham@cardboard.ai",
+        "rank": 2,
+        "verified": false,
+        "note": "inferred from pattern \u2014 not published"
+      }
+    ],
+    "mx": {
+      "ok": true,
+      "hosts": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "aspmx.l.google.com"
+      ]
+    },
+    "smtp_verification": {},
+    "errors": []
+  },
+  {
+    "url": "https://www.firstwork.com/",
+    "company_name": "Firstwork",
+    "domain": "firstwork.com",
+    "founder_name": "Vardhan Kapoor",
+    "founder_email": null,
+    "email_confidence": "none",
+    "email_evidence": [],
+    "founders": [
+      {
+        "name": "Vardhan Kapoor",
+        "email": null,
+        "email_confidence": "none",
+        "email_evidence": []
+      },
+      {
+        "name": "Shubham Choudhary",
+        "email": null,
+        "email_confidence": "none",
+        "email_evidence": []
+      }
+    ],
+    "fallback_contacts": [
+      {
+        "email": "contact@firstwork.com",
+        "type": "generic",
+        "source_url": "https://www.firstwork.com/privacy-policy"
+      }
+    ],
+    "yc": {
+      "matched": true,
+      "url": "https://www.ycombinator.com/companies/firstwork",
+      "batch": "Summer 2024",
+      "name": "FirstWork",
+      "slug": "firstwork",
+      "source": "index+scrape"
+    },
+    "personal_risk_emails": [],
+    "manual_next_steps": [
+      "Google dork: site:www.firstwork.com \"@www.firstwork.com\"",
+      "Google dork: \"Vardhan Kapoor\" \"@www.firstwork.com\"",
+      "Google dork: site:linkedin.com/in \"Firstwork\" founder",
+      "MCA / Zauba / Tofler: search legal name for Firstwork",
+      "LinkedIn: open founder profile \u2192 Contact info (manual)",
+      "Wayback Machine: old /contact page on www.firstwork.com"
+    ],
+    "compliance": [
+      "business_address_only",
+      "published_email_only_in_founder_email",
+      "verify_before_outreach_dpdp",
+      "inferred_candidates_are_not_published_verify_manually"
+    ],
+    "sources_scraped": [
+      "https://www.firstwork.com",
+      "https://www.firstwork.com/about-us",
+      "https://www.firstwork.com/careers",
+      "https://www.firstwork.com/privacy-policy"
+    ],
+    "email_pattern": {
+      "pattern": "first.last",
+      "confidence": "low",
+      "sample_emails": [
+        "contact@firstwork.com"
+      ]
+    },
+    "inferred_candidates": [
+      {
+        "email": "vardhan.kapoor@firstwork.com",
+        "rank": 1,
+        "verified": false,
+        "note": "inferred from pattern \u2014 not published"
+      },
+      {
+        "email": "vardhan@firstwork.com",
+        "rank": 2,
+        "verified": false,
+        "note": "inferred from pattern \u2014 not published"
+      }
+    ],
+    "mx": {
+      "ok": true,
+      "hosts": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "aspmx.l.google.com",
+        "aspmx2.googlemail.com",
+        "aspmx3.googlemail.com"
+      ]
+    },
+    "smtp_verification": {},
+    "errors": []
+  },
+  {
+    "url": "https://superkalam.com/",
+    "company_name": "SuperKalam: Your Personal AI Mentor for UPSC Preparation",
+    "domain": "superkalam.com",
+    "founder_name": "Vimal Singh Rathore",
+    "founder_email": null,
+    "email_confidence": "none",
+    "email_evidence": [],
+    "founders": [
+      {
+        "name": "Vimal Singh Rathore",
+        "email": null,
+        "email_confidence": "none",
+        "email_evidence": []
+      },
+      {
+        "name": "Aseem Gupta",
+        "email": null,
+        "email_confidence": "none",
+        "email_evidence": []
+      }
+    ],
+    "fallback_contacts": [
+      {
+        "email": "hello@superkalam.com",
+        "type": "generic",
+        "source_url": "https://superkalam.com"
+      }
+    ],
+    "yc": {
+      "matched": true,
+      "url": "https://www.ycombinator.com/companies/superkalam",
+      "batch": "Winter 2023",
+      "name": "SuperKalam",
+      "slug": "superkalam",
+      "source": "index+scrape"
+    },
+    "personal_risk_emails": [],
+    "manual_next_steps": [
+      "Google dork: site:superkalam.com \"@superkalam.com\"",
+      "Google dork: \"Vimal Singh Rathore\" \"@superkalam.com\"",
+      "Google dork: site:linkedin.com/in \"SuperKalam: Your Personal AI Mentor for UPSC Preparation\" founder",
+      "MCA / Zauba / Tofler: search legal name for SuperKalam: Your Personal AI Mentor for UPSC Preparation",
+      "LinkedIn: open founder profile \u2192 Contact info (manual)",
+      "Wayback Machine: old /contact page on superkalam.com"
+    ],
+    "compliance": [
+      "business_address_only",
+      "published_email_only_in_founder_email",
+      "verify_before_outreach_dpdp",
+      "inferred_candidates_are_not_published_verify_manually"
+    ],
+    "sources_scraped": [
+      "https://superkalam.com",
+      "https://superkalam.com/about-us",
+      "https://www.ycombinator.com/companies/superkalam/jobs",
+      "https://superkalam.com/privacy-policy"
+    ],
+    "email_pattern": {
+      "pattern": "first.last",
+      "confidence": "low",
+      "sample_emails": [
+        "hello@superkalam.com"
+      ]
+    },
+    "inferred_candidates": [
+      {
+        "email": "vimal.rathore@superkalam.com",
+        "rank": 1,
+        "verified": false,
+        "note": "inferred from pattern \u2014 not published"
+      },
+      {
+        "email": "vimal@superkalam.com",
+        "rank": 2,
+        "verified": false,
+        "note": "inferred from pattern \u2014 not published"
+      }
+    ],
+    "mx": {
+      "ok": true,
+      "hosts": [
+        "smtp.google.com"
+      ]
+    },
+    "smtp_verification": {},
+    "errors": []
+  },
+  {
+    "url": "https://www.imt.care/",
+    "company_name": "IMT Care",
+    "domain": "imt.care",
+    "founder_name": "Rachit Puri",
+    "founder_email": null,
+    "email_confidence": "none",
+    "email_evidence": [],
+    "founders": [
+      {
+        "name": "Rachit Puri",
+        "email": null,
+        "email_confidence": "none",
+        "email_evidence": []
+      },
+      {
+        "name": "Kunal Popat",
+        "email": null,
+        "email_confidence": "none",
+        "email_evidence": []
+      }
+    ],
+    "fallback_contacts": [],
+    "yc": {
+      "matched": true,
+      "url": "https://www.ycombinator.com/companies/imt-care",
+      "batch": "Winter 2022",
+      "name": "IMT Care",
+      "slug": "imt-care",
+      "source": "index+scrape"
+    },
+    "personal_risk_emails": [],
+    "manual_next_steps": [
+      "Google dork: site:www.imt.care \"@www.imt.care\"",
+      "Google dork: \"Rachit Puri\" \"@www.imt.care\"",
+      "Google dork: site:linkedin.com/in \"IMT Care\" founder",
+      "MCA / Zauba / Tofler: search legal name for IMT Care",
+      "LinkedIn: open founder profile \u2192 Contact info (manual)",
+      "Wayback Machine: old /contact page on www.imt.care"
+    ],
+    "compliance": [
+      "business_address_only",
+      "published_email_only_in_founder_email",
+      "verify_before_outreach_dpdp",
+      "inferred_candidates_are_not_published_verify_manually"
+    ],
+    "sources_scraped": [
+      "https://www.imt.care",
+      "https://www.imt.care/about",
+      "https://www.imt.care/contact",
+      "https://www.imt.care/privacy-policy"
+    ],
+    "email_pattern": {
+      "pattern": "first.last",
+      "confidence": "low",
+      "sample_emails": []
+    },
+    "inferred_candidates": [
+      {
+        "email": "rachit.puri@imt.care",
+        "rank": 1,
+        "verified": false,
+        "note": "inferred from pattern \u2014 not published"
+      },
+      {
+        "email": "rachit@imt.care",
+        "rank": 2,
+        "verified": false,
+        "note": "inferred from pattern \u2014 not published"
+      }
+    ],
+    "mx": {
+      "ok": true,
+      "hosts": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "aspmx.l.google.com"
+      ]
+    },
+    "smtp_verification": {},
+    "errors": []
+  },
+  {
+    "url": "https://startraven.com/",
+    "company_name": "Raven",
+    "domain": "startraven.com",
+    "founder_name": "Priyansh Srivastava",
+    "founder_email": null,
+    "email_confidence": "none",
+    "email_evidence": [],
+    "founders": [
+      {
+        "name": "Priyansh Srivastava",
+        "email": null,
+        "email_confidence": "none",
+        "email_evidence": []
+      },
+      {
+        "name": "Sriyansh Srivastava",
+        "email": null,
+        "email_confidence": "none",
+        "email_evidence": []
+      }
+    ],
+    "fallback_contacts": [],
+    "yc": {
+      "matched": true,
+      "url": "https://www.ycombinator.com/companies/raven",
+      "batch": "Summer 2022",
+      "name": "Raven",
+      "slug": "raven",
+      "source": "index+scrape"
+    },
+    "personal_risk_emails": [],
+    "manual_next_steps": [
+      "Google dork: site:startraven.com \"@startraven.com\"",
+      "Google dork: \"Priyansh Srivastava\" \"@startraven.com\"",
+      "Google dork: site:linkedin.com/in \"Raven\" founder",
+      "MCA / Zauba / Tofler: search legal name for Raven",
+      "LinkedIn: open founder profile \u2192 Contact info (manual)",
+      "Wayback Machine: old /contact page on startraven.com"
+    ],
+    "compliance": [
+      "business_address_only",
+      "published_email_only_in_founder_email",
+      "verify_before_outreach_dpdp",
+      "inferred_candidates_are_not_published_verify_manually"
+    ],
+    "sources_scraped": [
+      "https://startraven.com",
+      "https://startraven.com/about",
+      "https://startraven.com/about-us",
+      "https://startraven.com/aboutus",
+      "https://startraven.com/company",
+      "https://startraven.com/team",
+      "https://startraven.com/our-team",
+      "https://startraven.com/leadership",
+      "https://startraven.com/our-story",
+      "https://startraven.com/story",
+      "https://startraven.com/who-we-are",
+      "https://startraven.com/contact",
+      "https://startraven.com/contact-us",
+      "https://startraven.com/press",
+      "https://startraven.com/media",
+      "https://startraven.com/media-kit",
+      "https://startraven.com/careers",
+      "https://startraven.com/jobs",
+      "https://startraven.com/privacy",
+      "https://startraven.com/privacy-policy"
+    ],
+    "email_pattern": {
+      "pattern": "first",
+      "confidence": "low",
+      "sample_emails": [
+        "priyansh@startraven.com"
+      ]
+    },
+    "inferred_candidates": [
+      {
+        "email": "priyansh@startraven.com",
+        "rank": 1,
+        "verified": false,
+        "note": "inferred from pattern \u2014 not published"
+      }
+    ],
+    "mx": {
+      "ok": true,
+      "hosts": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "aspmx.l.google.com"
+      ]
+    },
+    "smtp_verification": {},
+    "errors": []
+  },
+  {
+    "url": "https://www.testmuai.com/",
+    "company_name": "TestMu AI: AI Testing Platform for Apps and AI Agents",
+    "domain": "testmuai.com",
+    "founder_name": "Asad Khan",
+    "founder_email": null,
+    "email_confidence": "none",
+    "email_evidence": [],
+    "founders": [
+      {
+        "name": "Asad Khan",
+        "email": null,
+        "email_confidence": "none",
+        "email_evidence": []
+      },
+      {
+        "name": "Jay Singh",
+        "email": null,
+        "email_confidence": "none",
+        "email_evidence": []
+      },
+      {
+        "name": "Mayank Bhola",
+        "email": null,
+        "email_confidence": "none",
+        "email_evidence": []
+      },
+      {
+        "name": "Mudit Singh",
+        "email": null,
+        "email_confidence": "none",
+        "email_evidence": []
+      }
+    ],
+    "fallback_contacts": [
+      {
+        "email": "sales@testmuai.com",
+        "type": "generic",
+        "source_url": "https://www.testmuai.com/contact-us/"
+      },
+      {
+        "email": "support@testmuai.com",
+        "type": "generic",
+        "source_url": "https://www.testmuai.com/contact-us/"
+      },
+      {
+        "email": "press@testmuai.com",
+        "type": "generic",
+        "source_url": "https://www.testmuai.com/contact-us/"
+      }
+    ],
+    "yc": {
+      "matched": false
+    },
+    "personal_risk_emails": [],
+    "manual_next_steps": [
+      "Google dork: site:www.testmuai.com \"@www.testmuai.com\"",
+      "Google dork: \"Asad Khan\" \"@www.testmuai.com\"",
+      "Google dork: site:linkedin.com/in \"TestMu AI: AI Testing Platform for Apps and AI Agents\" founder",
+      "MCA / Zauba / Tofler: search legal name for TestMu AI: AI Testing Platform for Apps and AI Agents",
+      "LinkedIn: open founder profile \u2192 Contact info (manual)",
+      "Wayback Machine: old /contact page on www.testmuai.com"
+    ],
+    "compliance": [
+      "business_address_only",
+      "published_email_only_in_founder_email",
+      "verify_before_outreach_dpdp",
+      "inferred_candidates_are_not_published_verify_manually"
+    ],
+    "sources_scraped": [
+      "https://www.testmuai.com",
+      "https://www.testmuai.com/about/",
+      "https://www.testmuai.com/contact-us/",
+      "https://www.testmuai.com/press/",
+      "https://www.testmuai.com/career/"
+    ],
+    "email_pattern": {
+      "pattern": "first.last",
+      "confidence": "low",
+      "sample_emails": [
+        "sales@testmuai.com",
+        "support@testmuai.com",
+        "press@testmuai.com"
+      ]
+    },
+    "inferred_candidates": [
+      {
+        "email": "asad.khan@testmuai.com",
+        "rank": 1,
+        "verified": false,
+        "note": "inferred from pattern \u2014 not published"
+      },
+      {
+        "email": "asad@testmuai.com",
+        "rank": 2,
+        "verified": false,
+        "note": "inferred from pattern \u2014 not published"
+      }
+    ],
+    "mx": {
+      "ok": true,
+      "hosts": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "aspmx.l.google.com"
+      ]
+    },
+    "smtp_verification": {},
+    "errors": []
+  },
+  {
+    "url": "https://mem0.ai/",
+    "company_name": "Mem0: AI Memory Layer for Agents",
+    "domain": "mem0.ai",
+    "founder_name": "Taranjeet Singh",
+    "founder_email": null,
+    "email_confidence": "none",
+    "email_evidence": [],
+    "founders": [
+      {
+        "name": "Taranjeet Singh",
+        "email": null,
+        "email_confidence": "none",
+        "email_evidence": []
+      },
+      {
+        "name": "Deshraj Yadav",
+        "email": null,
+        "email_confidence": "none",
+        "email_evidence": []
+      },
+      {
+        "name": "Abhi Arya",
+        "email": null,
+        "email_confidence": "none",
+        "email_evidence": []
+      }
+    ],
+    "fallback_contacts": [],
+    "yc": {
+      "matched": true,
+      "url": "https://www.ycombinator.com/companies/mem0",
+      "batch": "Summer 2024",
+      "name": "Mem0",
+      "slug": "mem0",
+      "source": "index+scrape"
+    },
+    "personal_risk_emails": [],
+    "manual_next_steps": [
+      "Google dork: site:mem0.ai \"@mem0.ai\"",
+      "Google dork: \"Taranjeet Singh\" \"@mem0.ai\"",
+      "Google dork: site:linkedin.com/in \"Mem0: AI Memory Layer for Agents\" founder",
+      "MCA / Zauba / Tofler: search legal name for Mem0: AI Memory Layer for Agents",
+      "LinkedIn: open founder profile \u2192 Contact info (manual)",
+      "Wayback Machine: old /contact page on mem0.ai"
+    ],
+    "compliance": [
+      "business_address_only",
+      "published_email_only_in_founder_email",
+      "verify_before_outreach_dpdp",
+      "inferred_candidates_are_not_published_verify_manually"
+    ],
+    "sources_scraped": [
+      "https://mem0.ai",
+      "https://mem0.ai/about-us",
+      "https://app.mem0.ai/enterprise?ref=contact",
+      "https://mem0.ai/careers",
+      "https://mem0.ai/privacy-policy"
+    ],
+    "email_pattern": {
+      "pattern": "first",
+      "confidence": "low",
+      "sample_emails": [
+        "taranjeet@mem0.ai"
+      ]
+    },
+    "inferred_candidates": [
+      {
+        "email": "taranjeet@mem0.ai",
+        "rank": 1,
+        "verified": false,
+        "note": "inferred from pattern \u2014 not published"
+      }
+    ],
+    "mx": {
+      "ok": true,
+      "hosts": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "aspmx.l.google.com"
+      ]
+    },
+    "smtp_verification": {},
+    "errors": []
+  },
+  {
+    "url": "https://www.skyroot.in/",
+    "company_name": "Skyroot",
+    "domain": "skyroot.in",
+    "founder_name": "Pawan Kumar Chandana",
+    "founder_email": null,
+    "email_confidence": "none",
+    "email_evidence": [],
+    "founders": [
+      {
+        "name": "Pawan Kumar Chandana",
+        "email": null,
+        "email_confidence": "none",
+        "email_evidence": []
+      },
+      {
+        "name": "Naga Bharath Daka",
+        "email": null,
+        "email_confidence": "none",
+        "email_evidence": []
+      }
+    ],
+    "fallback_contacts": [],
+    "yc": {
+      "matched": false
+    },
+    "personal_risk_emails": [],
+    "manual_next_steps": [
+      "Google dork: site:www.skyroot.in \"@www.skyroot.in\"",
+      "Google dork: site:linkedin.com/in \"Skyroot\" founder",
+      "MCA / Zauba / Tofler: search legal name for Skyroot",
+      "LinkedIn: open founder profile \u2192 Contact info (manual)",
+      "Wayback Machine: old /contact page on www.skyroot.in"
+    ],
+    "compliance": [
+      "business_address_only",
+      "published_email_only_in_founder_email",
+      "verify_before_outreach_dpdp"
+    ],
+    "sources_scraped": [
+      "https://www.skyroot.in",
+      "https://www.skyroot.in/about-skyroot",
+      "https://www.skyroot.in/contact",
+      "https://www.skyroot.in/careers"
+    ],
+    "email_pattern": {
+      "pattern": null,
+      "confidence": "low",
+      "sample_emails": []
+    },
+    "inferred_candidates": [],
+    "mx": {
+      "ok": true,
+      "hosts": [
+        "skyroot-in-1.fortimailcloud.com",
+        "skyroot-in-2.fortimailcloud.com",
+        "skyroot-in.mail.protection.outlook.com"
+      ]
+    },
+    "smtp_verification": {},
+    "errors": []
+  },
+  {
+    "url": "https://locus.sh/",
+    "company_name": "Locus",
+    "domain": "locus.sh",
+    "founder_name": "Nishith Rastogi",
+    "founder_email": null,
+    "email_confidence": "none",
+    "email_evidence": [],
+    "founders": [
+      {
+        "name": "Nishith Rastogi",
+        "email": null,
+        "email_confidence": "none",
+        "email_evidence": []
+      },
+      {
+        "name": "Geet Garg",
+        "email": null,
+        "email_confidence": "none",
+        "email_evidence": []
+      }
+    ],
+    "fallback_contacts": [
+      {
+        "email": "careers@locus.sh",
+        "type": "generic",
+        "source_url": "https://locus.sh/careers/"
+      },
+      {
+        "email": "privacy@locus.sh",
+        "type": "generic",
+        "source_url": "https://locus.sh/privacy-policy/"
+      }
+    ],
+    "yc": {
+      "matched": false
+    },
+    "personal_risk_emails": [],
+    "manual_next_steps": [
+      "Google dork: site:locus.sh \"@locus.sh\"",
+      "Google dork: \"Nishith Rastogi\" \"@locus.sh\"",
+      "Google dork: site:linkedin.com/in \"Locus\" founder",
+      "MCA / Zauba / Tofler: search legal name for Locus",
+      "LinkedIn: open founder profile \u2192 Contact info (manual)",
+      "Wayback Machine: old /contact page on locus.sh"
+    ],
+    "compliance": [
+      "business_address_only",
+      "published_email_only_in_founder_email",
+      "verify_before_outreach_dpdp",
+      "inferred_candidates_are_not_published_verify_manually"
+    ],
+    "sources_scraped": [
+      "https://locus.sh",
+      "https://locus.sh/about/",
+      "https://locus.sh/careers/",
+      "https://locus.sh/privacy-policy/"
+    ],
+    "email_pattern": {
+      "pattern": "first.last",
+      "confidence": "low",
+      "sample_emails": [
+        "careers@locus.sh",
+        "privacy@locus.sh"
+      ]
+    },
+    "inferred_candidates": [
+      {
+        "email": "nishith.rastogi@locus.sh",
+        "rank": 1,
+        "verified": false,
+        "note": "inferred from pattern \u2014 not published"
+      },
+      {
+        "email": "nishith@locus.sh",
+        "rank": 2,
+        "verified": false,
+        "note": "inferred from pattern \u2014 not published"
+      }
+    ],
+    "mx": {
+      "ok": true,
+      "hosts": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "aspmx.l.google.com",
+        "aspmx2.googlemail.com",
+        "aspmx3.googlemail.com"
+      ]
+    },
+    "smtp_verification": {},
+    "errors": []
+  }
+]

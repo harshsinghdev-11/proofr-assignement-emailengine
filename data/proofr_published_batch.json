@@ -1,0 +1,184 @@
+[
+  {
+    "url": "https://resend.com",
+    "company_name": "Resend \u00b7 Email for developers",
+    "domain": "resend.com",
+    "founder_name": "Zeno Rocha",
+    "founder_email": "zeno@resend.com",
+    "email_confidence": "published",
+    "email_evidence": [
+      "https://resend.com/about: \u2026onni Lundy What we believe Principles that dictate how we think, behave, and make decisions. Dec 6th, 2022 Zeno Rocha < zeno@resend.com > Do work that inspires others You can't inspire people by doing\u2026"
+    ],
+    "founders": [
+      {
+        "name": "Zeno Rocha",
+        "email": "zeno@resend.com",
+        "email_confidence": "published",
+        "email_evidence": [
+          "https://resend.com/about: \u2026onni Lundy What we believe Principles that dictate how we think, behave, and make decisions. Dec 6th, 2022 Zeno Rocha < zeno@resend.com > Do work that inspires others You can't inspire people by doing\u2026"
+        ]
+      },
+      {
+        "name": "Bu Kinoshita",
+        "email": "bu@resend.com",
+        "email_confidence": "published",
+        "email_evidence": [
+          "https://resend.com/about: \u2026team and assume positive intent . We communicate in a kind, direct, and transparent way . Dec 6th, 2022 Bu Kinoshita < bu@resend.com > Keep shipping Speed is key. We prioritize ruthlessly, have a stro\u2026"
+        ]
+      }
+    ],
+    "fallback_contacts": [],
+    "yc": {
+      "matched": true,
+      "url": "https://www.ycombinator.com/companies/resend",
+      "batch": "Winter 2023",
+      "name": "Resend",
+      "slug": "resend",
+      "source": "index+scrape"
+    },
+    "personal_risk_emails": [
+      {
+        "email": "emma@gmail.com",
+        "source_url": "https://resend.com",
+        "note": "freemail \u2014 not used for founder_email"
+      },
+      {
+        "email": "ava@yahoo.com",
+        "source_url": "https://resend.com",
+        "note": "freemail \u2014 not used for founder_email"
+      }
+    ],
+    "manual_next_steps": [],
+    "compliance": [
+      "business_address_only",
+      "published_email_only_in_founder_email",
+      "verify_before_outreach_dpdp",
+      "inferred_candidates_are_not_published_verify_manually"
+    ],
+    "sources_scraped": [
+      "https://resend.com",
+      "https://resend.com/about",
+      "https://resend.com/humans",
+      "https://resend.com/support#contact",
+      "https://resend.com/careers"
+    ],
+    "email_pattern": {
+      "pattern": "first",
+      "confidence": "low",
+      "sample_emails": [
+        "zeno@resend.com",
+        "jonni@resend.com",
+        "bu@resend.com",
+        "zeh@resend.com"
+      ]
+    },
+    "inferred_candidates": [
+      {
+        "email": "zeno@resend.com",
+        "rank": 1,
+        "verified": false,
+        "note": "inferred from pattern \u2014 not published"
+      }
+    ],
+    "mx": {
+      "ok": true,
+      "hosts": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "aspmx.l.google.com"
+      ]
+    },
+    "smtp_verification": {},
+    "errors": []
+  },
+  {
+    "url": "https://trigger.dev",
+    "company_name": "Trigger.dev",
+    "domain": "trigger.dev",
+    "founder_name": "Matt Aitken",
+    "founder_email": "matt@trigger.dev",
+    "email_confidence": "published",
+    "email_evidence": [
+      "https://www.ycombinator.com/companies/trigger-dev: \u2026matt@trigger.dev\u2026"
+    ],
+    "founders": [
+      {
+        "name": "Matt Aitken",
+        "email": "matt@trigger.dev",
+        "email_confidence": "published",
+        "email_evidence": [
+          "https://www.ycombinator.com/companies/trigger-dev: \u2026matt@trigger.dev\u2026"
+        ]
+      },
+      {
+        "name": "Eric Allam",
+        "email": null,
+        "email_confidence": "none",
+        "email_evidence": []
+      },
+      {
+        "name": "Dan Patel",
+        "email": null,
+        "email_confidence": "none",
+        "email_evidence": []
+      },
+      {
+        "name": "James Ritchie",
+        "email": null,
+        "email_confidence": "none",
+        "email_evidence": []
+      }
+    ],
+    "fallback_contacts": [],
+    "yc": {
+      "matched": true,
+      "url": "https://www.ycombinator.com/companies/trigger-dev",
+      "batch": "Winter 2023",
+      "name": "Trigger.dev",
+      "slug": "trigger-dev",
+      "source": "index+scrape"
+    },
+    "personal_risk_emails": [],
+    "manual_next_steps": [],
+    "compliance": [
+      "business_address_only",
+      "published_email_only_in_founder_email",
+      "verify_before_outreach_dpdp",
+      "inferred_candidates_are_not_published_verify_manually"
+    ],
+    "sources_scraped": [
+      "https://trigger.dev",
+      "https://trigger.dev/contact",
+      "https://trigger.dev/careers"
+    ],
+    "email_pattern": {
+      "pattern": "first",
+      "confidence": "low",
+      "sample_emails": [
+        "matt@trigger.dev"
+      ]
+    },
+    "inferred_candidates": [
+      {
+        "email": "matt@trigger.dev",
+        "rank": 1,
+        "verified": false,
+        "note": "inferred from pattern \u2014 not published"
+      }
+    ],
+    "mx": {
+      "ok": true,
+      "hosts": [
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "aspmx.l.google.com"
+      ]
+    },
+    "smtp_verification": {},
+    "errors": []
+  }
+]

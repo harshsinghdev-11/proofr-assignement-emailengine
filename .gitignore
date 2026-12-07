@@ -1,0 +1,10 @@
+bin/check_if_email_exists.cmd
+bin/check_if_email_exists.ps1
+tools/reacher/
+.venv/
+__pycache__/
+*.pyc
+.env
+.eggs/
+dist/
+*.egg-info/
